@@ -1,0 +1,1 @@
+{"form":"invoice.fpt","output":"invoice_INV-202602-002.pdf","params":{"INVOICE_NO":"INV-202602-002","CUSTOMER_NAME":"有限会社サンプル","SUBTOTAL":250000,"TAX":25000.0,"TOTAL_AMOUNT":275000.0,"ISSUE_DATE":"2026-02-18","DUE_DATE":"2026-03-20"}}

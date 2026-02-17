@@ -1,0 +1,1 @@
+{"form":"invoice.fpt","output":"invoice_INV-202602-001.pdf","params":{"INVOICE_NO":"INV-202602-001","CUSTOMER_NAME":"株式会社テスト商事","SUBTOTAL":100000,"TAX":10000.0,"TOTAL_AMOUNT":110000.0,"ISSUE_DATE":"2026-02-18","DUE_DATE":"2026-03-20"}}

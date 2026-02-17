@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//dev-db:1521/DEVORCL
+    username: batch_dev
+    password: ${DB_PASSWORD}
+
+  jpa:
+    show-sql: true
+
+  batch:
+    jdbc:
+      initialize-schema: always
+
+svf:
+  form-dir: ./src/main/resources/svf
+  output-dir: ./output/pdf
+
+logging:
+  level:
+    com.example.batch: DEBUG
+    org.springframework.batch: DEBUG

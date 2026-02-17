@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//prod-db:1521/PRODORCL
+    username: batch_prod
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+
+svf:
+  form-dir: /app/forms/svf
+  output-dir: /app/output/pdf
+  server-host: svf-prod.internal
+  server-port: 50080
+
+logging:
+  level:
+    com.example.batch: INFO
+    org.springframework.batch: WARN

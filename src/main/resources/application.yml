@@ -1,0 +1,45 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//localhost:1521/ORCL
+    username: batch_user
+    password: ${DB_PASSWORD}
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    database-platform: org.hibernate.dialect.OracleDialect
+
+  batch:
+    jdbc:
+      initialize-schema: never
+    job:
+      enabled: false
+
+# SVF settings
+svf:
+  mode: mock                        # mock: JSONL出力, svf: SVF API出力
+  form-dir: /app/forms/svf
+  output-dir: /app/output/pdf
+  server-host: svf-server.example.com
+  server-port: 50080
+
+# Logging
+logging:
+  level:
+    com.example.batch: INFO
+    org.springframework.batch: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
+# Actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,batch
