@@ -27,6 +27,7 @@ public class InvoiceWriter extends SvfItemWriter<InvoiceDto> {
         params.put("TOTAL_AMOUNT", dto.getTotalAmount());
         params.put("ISSUE_DATE", dto.getIssueDate().toString());
         params.put("DUE_DATE", dto.getDueDate().toString());
+        params.put("REG_NUMBER", dto.getRegistrationNumber());
         return params;
     }
 

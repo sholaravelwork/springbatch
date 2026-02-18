@@ -16,4 +16,5 @@ public class InvoiceDto {
     private BigDecimal totalAmount;
     private LocalDate issueDate;
     private LocalDate dueDate;
+    private String registrationNumber;
 }

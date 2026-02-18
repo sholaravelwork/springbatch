@@ -21,6 +21,9 @@ spring:
     job:
       enabled: false
 
+  invoice:
+    registration-number:T1234567890123
+
 # SVF settings
 svf:
   mode: mock                        # mock: JSONL出力, svf: SVF API出力
